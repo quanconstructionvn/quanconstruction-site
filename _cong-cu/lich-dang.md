@@ -1,26 +1,10 @@
-# Lịch đăng bài viết – cập nhật 15/11/2026
+# Lịch đăng bài viết – cập nhật 01/12/2026
 <!-- Người tạo: Quang Mai Phú. File tạo tự động bởi _cong-cu/lich-dang.py, không sửa tay. -->
 
-Đã đăng: 19 bài · Hẹn đăng: 98 bài (bài cuối 27/12/2027)
+Đã đăng: 35 bài · Hẹn đăng: 82 bài (bài cuối 27/12/2027)
 
 ## Sắp đăng
 
-- 16/11/2026 – [Xây nhà ở có bắt buộc thuê giám sát thi công không? (2026)](/tin-tuc/xay-nha-o-co-bat-buoc-thue-giam-sat-thi-cong-2026.html)
-- 17/11/2026 – [Giấy phép xây dựng có thời hạn 2026: điều kiện, hồ sơ, lưu ý](/tin-tuc/giay-phep-xay-dung-co-thoi-han-2026.html)
-- 18/11/2026 – [Những trường hợp không được cấp sổ đỏ theo Luật Đất đai 2024](/tin-tuc/truong-hop-khong-duoc-cap-so-do-2026.html)
-- 19/11/2026 – [Điều kiện mua nhà ở xã hội 2026: đối tượng, nhà ở, thu nhập](/tin-tuc/dieu-kien-mua-nha-o-xa-hoi-2026.html)
-- 20/11/2026 – [Đặt cọc mua bán nhà đất 2026: lập hợp đồng cọc, phạt cọc thế nào?](/tin-tuc/dat-coc-mua-ban-nha-dat-2026.html)
-- 21/11/2026 – [Xin thông tin quy hoạch trước khi mua đất, xây nhà 2026: hỏi ở đâu?](/tin-tuc/xin-thong-tin-quy-hoach-truoc-khi-mua-dat-xay-nha-2026.html)
-- 22/11/2026 – [Bảo lãnh thực hiện hợp đồng xây dựng 2026: mức 2–10%, hoàn trả](/tin-tuc/bao-lanh-thuc-hien-hop-dong-xay-dung-2026.html)
-- 23/11/2026 – [Phạt vi phạm và bồi thường thiệt hại trong hợp đồng xây dựng 2026](/tin-tuc/phat-vi-pham-boi-thuong-hop-dong-xay-dung-2026.html)
-- 24/11/2026 – [Bảo hành nhà ở, công trình xây dựng 2026: thời hạn và mức tiền](/tin-tuc/bao-hanh-cong-trinh-xay-dung-nha-o-2026.html)
-- 25/11/2026 – [Nhật ký thi công và hồ sơ hoàn thành công trình nhà ở 2026](/tin-tuc/nhat-ky-thi-cong-va-ho-so-hoan-thanh-cong-trinh-nha-o-2026.html)
-- 26/11/2026 – [Cấp lại, thu hồi, hủy giấy phép xây dựng 2026: thủ tục, thời hạn](/tin-tuc/cap-lai-thu-hoi-huy-giay-phep-xay-dung-2026.html)
-- 27/11/2026 – [Mua bán đất không sang tên trong 30 ngày bị phạt bao nhiêu? (2026)](/tin-tuc/mua-ban-dat-khong-sang-ten-bi-phat-2026.html)
-- 28/11/2026 – [Người nước ngoài mua nhà ở tại Việt Nam 2026: điều kiện, giới hạn](/tin-tuc/nguoi-nuoc-ngoai-mua-nha-o-tai-viet-nam-2026.html)
-- 29/11/2026 – [Ủy quyền mua bán, sang tên nhà đất 2026: rủi ro và lưu ý](/tin-tuc/uy-quyen-mua-ban-sang-ten-nha-dat-rui-ro-2026.html)
-- 30/11/2026 – [Thanh toán hợp đồng xây dựng 2026: hồ sơ, thời hạn, lãi chậm trả](/tin-tuc/thanh-toan-hop-dong-xay-dung-ho-so-thoi-han-2026.html)
-- 01/12/2026 – [Điều chỉnh giá hợp đồng xây dựng 2026: khi nào được điều chỉnh?](/tin-tuc/dieu-chinh-gia-hop-dong-xay-dung-2026.html)
 - 02/12/2026 – [Cấp công trình nhà ở riêng lẻ 2026: cách xác định cấp III, cấp IV](/tin-tuc/cap-cong-trinh-nha-o-rieng-le-xac-dinh-the-nao-2026.html)
 - 03/12/2026 – [Chứng chỉ hành nghề hoạt động xây dựng cá nhân 2026: điều kiện, hồ sơ](/tin-tuc/chung-chi-hanh-nghe-hoat-dong-xay-dung-ca-nhan-2026.html)
 - 04/12/2026 – [Phạt vi phạm an toàn, che chắn khi thi công nhà ở 2026](/tin-tuc/phat-vi-pham-an-toan-che-chan-khi-thi-cong-nha-2026.html)
@@ -106,6 +90,22 @@
 
 ## Đã đăng (mới nhất trước)
 
+- 01/12/2026 – [Điều chỉnh giá hợp đồng xây dựng 2026: khi nào được điều chỉnh?](/tin-tuc/dieu-chinh-gia-hop-dong-xay-dung-2026.html)
+- 30/11/2026 – [Thanh toán hợp đồng xây dựng 2026: hồ sơ, thời hạn, lãi chậm trả](/tin-tuc/thanh-toan-hop-dong-xay-dung-ho-so-thoi-han-2026.html)
+- 29/11/2026 – [Ủy quyền mua bán, sang tên nhà đất 2026: rủi ro và lưu ý](/tin-tuc/uy-quyen-mua-ban-sang-ten-nha-dat-rui-ro-2026.html)
+- 28/11/2026 – [Người nước ngoài mua nhà ở tại Việt Nam 2026: điều kiện, giới hạn](/tin-tuc/nguoi-nuoc-ngoai-mua-nha-o-tai-viet-nam-2026.html)
+- 27/11/2026 – [Mua bán đất không sang tên trong 30 ngày bị phạt bao nhiêu? (2026)](/tin-tuc/mua-ban-dat-khong-sang-ten-bi-phat-2026.html)
+- 26/11/2026 – [Cấp lại, thu hồi, hủy giấy phép xây dựng 2026: thủ tục, thời hạn](/tin-tuc/cap-lai-thu-hoi-huy-giay-phep-xay-dung-2026.html)
+- 25/11/2026 – [Nhật ký thi công và hồ sơ hoàn thành công trình nhà ở 2026](/tin-tuc/nhat-ky-thi-cong-va-ho-so-hoan-thanh-cong-trinh-nha-o-2026.html)
+- 24/11/2026 – [Bảo hành nhà ở, công trình xây dựng 2026: thời hạn và mức tiền](/tin-tuc/bao-hanh-cong-trinh-xay-dung-nha-o-2026.html)
+- 23/11/2026 – [Phạt vi phạm và bồi thường thiệt hại trong hợp đồng xây dựng 2026](/tin-tuc/phat-vi-pham-boi-thuong-hop-dong-xay-dung-2026.html)
+- 22/11/2026 – [Bảo lãnh thực hiện hợp đồng xây dựng 2026: mức 2–10%, hoàn trả](/tin-tuc/bao-lanh-thuc-hien-hop-dong-xay-dung-2026.html)
+- 21/11/2026 – [Xin thông tin quy hoạch trước khi mua đất, xây nhà 2026: hỏi ở đâu?](/tin-tuc/xin-thong-tin-quy-hoach-truoc-khi-mua-dat-xay-nha-2026.html)
+- 20/11/2026 – [Đặt cọc mua bán nhà đất 2026: lập hợp đồng cọc, phạt cọc thế nào?](/tin-tuc/dat-coc-mua-ban-nha-dat-2026.html)
+- 19/11/2026 – [Điều kiện mua nhà ở xã hội 2026: đối tượng, nhà ở, thu nhập](/tin-tuc/dieu-kien-mua-nha-o-xa-hoi-2026.html)
+- 18/11/2026 – [Những trường hợp không được cấp sổ đỏ theo Luật Đất đai 2024](/tin-tuc/truong-hop-khong-duoc-cap-so-do-2026.html)
+- 17/11/2026 – [Giấy phép xây dựng có thời hạn 2026: điều kiện, hồ sơ, lưu ý](/tin-tuc/giay-phep-xay-dung-co-thoi-han-2026.html)
+- 16/11/2026 – [Xây nhà ở có bắt buộc thuê giám sát thi công không? (2026)](/tin-tuc/xay-nha-o-co-bat-buoc-thue-giam-sat-thi-cong-2026.html)
 - 15/11/2026 – [Nghiệm thu công trình nhà ở 2026: các bước, biên bản, hồ sơ](/tin-tuc/nghiem-thu-cong-trinh-nha-o-2026.html)
 - 14/11/2026 – [Hợp đồng thi công xây nhà ở 2026: những nội dung cần có](/tin-tuc/hop-dong-thi-cong-xay-nha-o-noi-dung-bat-buoc-2026.html)
 - 13/11/2026 – [Phí, lệ phí xây dựng giảm 50% đến hết 31/12/2026: khoản nào được giảm?](/tin-tuc/phi-le-phi-xay-dung-giam-50-den-het-2026.html)

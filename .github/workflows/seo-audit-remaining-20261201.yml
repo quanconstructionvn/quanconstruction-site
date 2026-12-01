@@ -1,0 +1,32 @@
+# Người tạo: Quang Mai Phú
+name: Kiểm tra 16 URL còn lại
+on:
+  push:
+    branches: [seo/kiem-tra-url-con-lai-20261201]
+permissions:
+  contents: read
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r _cong-cu/seo-requirements.txt
+      - name: Đọc trạng thái lập chỉ mục
+        env:
+          GSC_CREDENTIALS_JSON: ${{ secrets.GSC_CREDENTIALS_JSON }}
+        run: |
+          PYTHONPATH=_cong-cu python - <<'PY'
+          import os
+          import seo_audit as audit
+          urls = ["https://quanconstruction.biz.vn/tin-tuc/nhat-ky-thi-cong-va-ho-so-hoan-thanh-cong-trinh-nha-o-2026.html","https://quanconstruction.biz.vn/tin-tuc/phat-vi-pham-boi-thuong-hop-dong-xay-dung-2026.html","https://quanconstruction.biz.vn/tin-tuc/phi-le-phi-xay-dung-giam-50-den-het-2026.html","https://quanconstruction.biz.vn/tin-tuc/tam-ung-hop-dong-xay-dung-2026.html","https://quanconstruction.biz.vn/tin-tuc/tham-dinh-thiet-ke-pccc-cong-trinh-nao-phai-lam-2026.html","https://quanconstruction.biz.vn/tin-tuc/thanh-toan-hop-dong-xay-dung-ho-so-thoi-han-2026.html","https://quanconstruction.biz.vn/tin-tuc/thu-tuc-xin-giay-phep-xay-dung-nha-o-rieng-le-2026.html","https://quanconstruction.biz.vn/tin-tuc/thue-thu-nhap-ca-nhan-khi-ban-nha-dat-2026.html","https://quanconstruction.biz.vn/tin-tuc/truong-hop-khong-duoc-cap-so-do-2026.html","https://quanconstruction.biz.vn/tin-tuc/tu-thiet-ke-nha-o-khi-nao-phai-thue-don-vi-thiet-ke-2026.html","https://quanconstruction.biz.vn/tin-tuc/uy-quyen-mua-ban-sang-ten-nha-dat-rui-ro-2026.html","https://quanconstruction.biz.vn/tin-tuc/xay-nha-khong-phep-sai-phep-bi-phat-the-nao-2026.html","https://quanconstruction.biz.vn/tin-tuc/xay-nha-o-co-bat-buoc-thue-giam-sat-thi-cong-2026.html","https://quanconstruction.biz.vn/tin-tuc/xin-thong-tin-quy-hoach-truoc-khi-mua-dat-xay-nha-2026.html","https://quanconstruction.biz.vn/tin-tuc/yeu-cau-phong-chay-chua-chay-doi-voi-nha-o-2026.html","https://quanconstruction.biz.vn/tuyen-dung.html"]
+          assert all(audit.allowed_url(url) for url in urls)
+          rows = [audit.check_page(url) for url in urls]
+          state = audit.inspect_pages(rows, os.environ['GSC_CREDENTIALS_JSON'], audit.SITE+'/')
+          print(audit.markdown_report(rows, state, [], len(urls)))
+          if state != 'connected':
+              raise SystemExit(1)
+          PY

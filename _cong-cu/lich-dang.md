@@ -1,25 +1,10 @@
-# Lịch đăng bài viết – cập nhật 01/12/2026
+# Lịch đăng bài viết – cập nhật 16/12/2026
 <!-- Người tạo: Quang Mai Phú. File tạo tự động bởi _cong-cu/lich-dang.py, không sửa tay. -->
 
-Đã đăng: 35 bài · Hẹn đăng: 82 bài (bài cuối 27/12/2027)
+Đã đăng: 50 bài · Hẹn đăng: 67 bài (bài cuối 27/12/2027)
 
 ## Sắp đăng
 
-- 02/12/2026 – [Cấp công trình nhà ở riêng lẻ 2026: cách xác định cấp III, cấp IV](/tin-tuc/cap-cong-trinh-nha-o-rieng-le-xac-dinh-the-nao-2026.html)
-- 03/12/2026 – [Chứng chỉ hành nghề hoạt động xây dựng cá nhân 2026: điều kiện, hồ sơ](/tin-tuc/chung-chi-hanh-nghe-hoat-dong-xay-dung-ca-nhan-2026.html)
-- 04/12/2026 – [Phạt vi phạm an toàn, che chắn khi thi công nhà ở 2026](/tin-tuc/phat-vi-pham-an-toan-che-chan-khi-thi-cong-nha-2026.html)
-- 05/12/2026 – [Lấn, chiếm đất bị phạt thế nào? Mức phạt theo Nghị định 123/2024](/tin-tuc/lan-chiem-dat-bi-phat-the-nao-2026.html)
-- 06/12/2026 – [Thời hạn sử dụng nhà chung cư: khi nào phải phá dỡ? (2026)](/tin-tuc/thoi-han-su-dung-nha-chung-cu-khi-nao-phai-pha-do-2026.html)
-- 07/12/2026 – [Vi phạm phòng cháy chữa cháy bị phạt thế nào? Mức phạt 2026](/tin-tuc/vi-pham-phong-chay-chua-chay-bi-phat-the-nao-2026.html)
-- 08/12/2026 – [Quyết toán và thanh lý hợp đồng xây dựng 2026: hồ sơ, thời hạn](/tin-tuc/quyet-toan-thanh-ly-hop-dong-xay-dung-2026.html)
-- 09/12/2026 – [Các loại giá hợp đồng xây dựng: trọn gói, đơn giá cố định, điều chỉnh](/tin-tuc/cac-loai-gia-hop-dong-xay-dung-tron-goi-don-gia-2026.html)
-- 10/12/2026 – [Bảo trì nhà ở, công trình xây dựng 2026: quy trình và chi phí](/tin-tuc/bao-tri-nha-o-cong-trinh-xay-dung-2026.html)
-- 11/12/2026 – [Doanh nghiệp xây dựng 2026 còn cần chứng chỉ năng lực không?](/tin-tuc/chung-chi-nang-luc-hoat-dong-xay-dung-to-chuc-2026.html)
-- 12/12/2026 – [Xây nhà làm lún, nứt nhà hàng xóm: ai bồi thường? (2026)](/tin-tuc/xay-nha-lam-lun-nut-nha-hang-xom-boi-thuong-2026.html)
-- 13/12/2026 – [Tự ý chuyển mục đích sử dụng đất bị phạt bao nhiêu? (2026)](/tin-tuc/tu-y-chuyen-muc-dich-su-dung-dat-bi-phat-2026.html)
-- 14/12/2026 – [Kinh phí bảo trì 2% nhà chung cư: ai đóng, ai quản lý?](/tin-tuc/kinh-phi-bao-tri-2-phan-tram-nha-chung-cu-2026.html)
-- 15/12/2026 – [Thuế khi tặng cho, thừa kế nhà đất 2026: ai được miễn, ai nộp 10%?](/tin-tuc/thue-khi-tang-cho-thua-ke-nha-dat-2026.html)
-- 16/12/2026 – [Dự toán xây dựng gồm những chi phí gì? Hướng dẫn 2026](/tin-tuc/du-toan-xay-dung-gom-nhung-chi-phi-gi-2026.html)
 - 17/12/2026 – [Giải quyết tranh chấp hợp đồng xây dựng 2026: hòa giải, trọng tài, tòa](/tin-tuc/giai-quyet-tranh-chap-hop-dong-xay-dung-2026.html)
 - 18/12/2026 – [Tạm dừng, chấm dứt hợp đồng xây dựng 2026: khi nào được làm?](/tin-tuc/tam-dung-cham-dut-hop-dong-xay-dung-2026.html)
 - 19/12/2026 – [Sự cố công trình xây dựng 2026: chủ nhà, nhà thầu phải làm gì?](/tin-tuc/su-co-cong-trinh-xay-dung-xu-ly-the-nao-2026.html)
@@ -90,6 +75,21 @@
 
 ## Đã đăng (mới nhất trước)
 
+- 16/12/2026 – [Dự toán xây dựng gồm những chi phí gì? Hướng dẫn 2026](/tin-tuc/du-toan-xay-dung-gom-nhung-chi-phi-gi-2026.html)
+- 15/12/2026 – [Thuế khi tặng cho, thừa kế nhà đất 2026: ai được miễn, ai nộp 10%?](/tin-tuc/thue-khi-tang-cho-thua-ke-nha-dat-2026.html)
+- 14/12/2026 – [Kinh phí bảo trì 2% nhà chung cư: ai đóng, ai quản lý?](/tin-tuc/kinh-phi-bao-tri-2-phan-tram-nha-chung-cu-2026.html)
+- 13/12/2026 – [Tự ý chuyển mục đích sử dụng đất bị phạt bao nhiêu? (2026)](/tin-tuc/tu-y-chuyen-muc-dich-su-dung-dat-bi-phat-2026.html)
+- 12/12/2026 – [Xây nhà làm lún, nứt nhà hàng xóm: ai bồi thường? (2026)](/tin-tuc/xay-nha-lam-lun-nut-nha-hang-xom-boi-thuong-2026.html)
+- 11/12/2026 – [Doanh nghiệp xây dựng 2026 còn cần chứng chỉ năng lực không?](/tin-tuc/chung-chi-nang-luc-hoat-dong-xay-dung-to-chuc-2026.html)
+- 10/12/2026 – [Bảo trì nhà ở, công trình xây dựng 2026: quy trình và chi phí](/tin-tuc/bao-tri-nha-o-cong-trinh-xay-dung-2026.html)
+- 09/12/2026 – [Các loại giá hợp đồng xây dựng: trọn gói, đơn giá cố định, điều chỉnh](/tin-tuc/cac-loai-gia-hop-dong-xay-dung-tron-goi-don-gia-2026.html)
+- 08/12/2026 – [Quyết toán và thanh lý hợp đồng xây dựng 2026: hồ sơ, thời hạn](/tin-tuc/quyet-toan-thanh-ly-hop-dong-xay-dung-2026.html)
+- 07/12/2026 – [Vi phạm phòng cháy chữa cháy bị phạt thế nào? Mức phạt 2026](/tin-tuc/vi-pham-phong-chay-chua-chay-bi-phat-the-nao-2026.html)
+- 06/12/2026 – [Thời hạn sử dụng nhà chung cư: khi nào phải phá dỡ? (2026)](/tin-tuc/thoi-han-su-dung-nha-chung-cu-khi-nao-phai-pha-do-2026.html)
+- 05/12/2026 – [Lấn, chiếm đất bị phạt thế nào? Mức phạt theo Nghị định 123/2024](/tin-tuc/lan-chiem-dat-bi-phat-the-nao-2026.html)
+- 04/12/2026 – [Phạt vi phạm an toàn, che chắn khi thi công nhà ở 2026](/tin-tuc/phat-vi-pham-an-toan-che-chan-khi-thi-cong-nha-2026.html)
+- 03/12/2026 – [Chứng chỉ hành nghề hoạt động xây dựng cá nhân 2026: điều kiện, hồ sơ](/tin-tuc/chung-chi-hanh-nghe-hoat-dong-xay-dung-ca-nhan-2026.html)
+- 02/12/2026 – [Cấp công trình nhà ở riêng lẻ 2026: cách xác định cấp III, cấp IV](/tin-tuc/cap-cong-trinh-nha-o-rieng-le-xac-dinh-the-nao-2026.html)
 - 01/12/2026 – [Điều chỉnh giá hợp đồng xây dựng 2026: khi nào được điều chỉnh?](/tin-tuc/dieu-chinh-gia-hop-dong-xay-dung-2026.html)
 - 30/11/2026 – [Thanh toán hợp đồng xây dựng 2026: hồ sơ, thời hạn, lãi chậm trả](/tin-tuc/thanh-toan-hop-dong-xay-dung-ho-so-thoi-han-2026.html)
 - 29/11/2026 – [Ủy quyền mua bán, sang tên nhà đất 2026: rủi ro và lưu ý](/tin-tuc/uy-quyen-mua-ban-sang-ten-nha-dat-rui-ro-2026.html)
